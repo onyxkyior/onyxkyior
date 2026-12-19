@@ -57,8 +57,10 @@ Off the clock: The Sims, anime, digging for vinyl, thrift stores, painting, and 
 <img src="assets/gen/h-latest.svg" height="44" alt="latest on my github" />
 
 <!-- RECENT:START -->
-- **[workintexas-reimagined](https://github.com/onyxkyior/workintexas-reimagined)**: independent redesign concept of the Texas job site `TypeScript`
-- **[summer26](https://github.com/onyxkyior/summer26)**: interactive animated series that teaches English
+- **[ponyfunds](https://github.com/onyxkyior/ponyfunds)** `HTML` <sub>updated 2026-12-18</sub>
+- **[workintexas-reimagined](https://github.com/onyxkyior/workintexas-reimagined)** `TypeScript` <sub>updated 2026-12-18</sub>
+- **[portfolio](https://github.com/onyxkyior/portfolio)**: Jessica Ogwuru portfolio site `JavaScript` <sub>updated 2026-12-18</sub>
+- **[summer26](https://github.com/onyxkyior/summer26)** <sub>updated 2026-12-17</sub>
 <!-- RECENT:END -->
 
 <img src="assets/gen/h-tools.svg" height="44" alt="tools" />
