@@ -40,26 +40,24 @@ function banner() {
   // skyline
   let x = 0; const base = h;
   while (x < w) {
-    const bw = 40 + Math.floor(rnd() * 5) * 16, bh = (x < 640 ? 40 + Math.floor(rnd() * 5) * 12 : 60 + Math.floor(rnd() * 9) * 16);
+    const bw = 40 + Math.floor(rnd() * 5) * 16, bh = 36 + Math.floor(rnd() * 6) * 12;
     s += `<rect x="${x}" y="${base - bh}" width="${bw}" height="${bh}" fill="#081029"/>`;
     for (let wy = base - bh + 12; wy < base - 8; wy += 16) for (let wx = x + 8; wx < x + bw - 8; wx += 12) if (rnd() < 0.22) s += `<rect x="${wx}" y="${wy}" width="4" height="6" fill="${rnd() < 0.7 ? C.gold : C.sky}" opacity=".8"/>`;
     x += bw + 4;
   }
-  // Reunion Tower
-  const tx = 800; s += `<rect x="${tx - 6}" y="${base - 220}" width="12" height="220" fill="#081029"/>`;
-  s += `<rect x="${tx - 28}" y="${base - 262}" width="56" height="44" fill="#081029"/><rect x="${tx - 20}" y="${base - 270}" width="40" height="60" fill="#081029"/>`;
-  for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) s += `<rect x="${tx - 18 + i * 8}" y="${base - 262 + j * 10}" width="4" height="4" fill="${C.sky}" opacity=".9"/>`;
-  // text
-  s += `<text x="72" y="110" font-family="Silkscreen" font-size="20" fill="${C.sky}">&gt; hello_world();</text>`;
-  s += `<text x="68" y="180" font-family="PixelifySans" font-size="72" fill="${C.white}">${esc(P.name)}</text>`;
-  s += `<rect x="72" y="198" width="120" height="8" fill="${C.blue}"/><rect x="192" y="198" width="8" height="8" fill="${C.sky}"/>`;
-  s += `<text x="72" y="240" font-family="Silkscreen" font-size="18" fill="${C.light}">${esc(P.tagline.toUpperCase())}</text>`;
-  let cx = 72;
-  for (const c of P.chips) { const cw = W(c, 14, 0.7) + 28; s += pxBox(cx, 262, cw, 36, C.navy2, null, 2) + `<text x="${cx + 14}" y="285" font-family="Silkscreen" font-size="14" fill="${C.white}">${esc(c)}</text>`; cx += cw + 12; }
-  // pixel headshot
-  const ax = 930, ay = 60, sz = 300;
-  s += pxBox(ax - 8, ay - 8, sz + 16, sz + 16, C.navy, null, 8);
-  s += `<image href="data:image/jpeg;base64,${b64('assets/me.jpg')}" x="${ax}" y="${ay}" width="${sz}" height="${sz}"/>`;
+  // Reunion Tower (right edge, clear of the text)
+  const tx = 1170; s += `<rect x="${tx - 6}" y="${base - 200}" width="12" height="200" fill="#081029"/>`;
+  s += `<rect x="${tx - 28}" y="${base - 242}" width="56" height="44" fill="#081029"/><rect x="${tx - 20}" y="${base - 250}" width="40" height="60" fill="#081029"/>`;
+  for (let i = 0; i < 5; i++) for (let j = 0; j < 4; j++) s += `<rect x="${tx - 18 + i * 8}" y="${base - 242 + j * 10}" width="4" height="4" fill="${C.sky}" opacity=".9"/>`;
+  // text, centered and big so it reads on a phone
+  const mid = w / 2;
+  s += `<text x="${mid}" y="88" text-anchor="middle" font-family="Silkscreen" font-size="22" fill="${C.sky}">&gt; hello_world();</text>`;
+  s += `<text x="${mid}" y="178" text-anchor="middle" font-family="PixelifySans" font-size="96" fill="${C.white}">${esc(P.name)}</text>`;
+  s += `<rect x="${mid - 80}" y="198" width="152" height="8" fill="${C.blue}"/><rect x="${mid + 72}" y="198" width="8" height="8" fill="${C.sky}"/>`;
+  s += `<text x="${mid}" y="244" text-anchor="middle" font-family="Silkscreen" font-size="24" fill="${C.light}">${esc(P.tagline.toUpperCase())}</text>`;
+  const cws = P.chips.map(c => W(c, 17, 0.7) + 32); const tot = cws.reduce((a, b) => a + b, 0) + 14 * (cws.length - 1);
+  let cx = mid - tot / 2;
+  P.chips.forEach((c, i) => { s += pxBox(cx, 266, cws[i], 40, C.navy2, null, 2) + `<text x="${cx + 16}" y="292" font-family="Silkscreen" font-size="17" fill="${C.white}">${esc(c)}</text>`; cx += cws[i] + 14; });
   out('banner.svg', `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(P.name)}, ${esc(P.tagline)}">${fontCss(['pixel', 'silk'])}<clipPath id="r"><rect width="${w}" height="${h}" rx="12"/></clipPath><g clip-path="url(#r)" shape-rendering="crispEdges">${s}</g></svg>`);
 }
 
