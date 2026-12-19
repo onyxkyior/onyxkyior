@@ -1,0 +1,50 @@
+{
+  "user": "onyxkyior",
+  "name": "Jessica Ogwuru",
+  "tagline": "Marketer by instinct, analyst in training",
+  "chips": ["Consumer insights", "Analytics", "Product strategy", "Prototyping"],
+  "links": [
+    { "label": "Portfolio", "url": "https://portfolio-onyxkyior.vercel.app" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/jessica-ogwuru/" },
+    { "label": "Email", "url": "mailto:jogwuru@smu.edu" }
+  ],
+  "tools": ["Tableau", "Alteryx", "SQL", "R", "Python", "Excel", "Qualtrics", "HubSpot", "WordPress", "Canva", "Claude", "ChatGPT", "Gemini", "Azure", "GitHub Actions"],
+  "projects": [
+    {
+      "id": "hegi-match", "title": "Hegi Match", "kind": "AI app, live on Azure",
+      "text": "Matches SMU students to internships by each program's rules. Approved by Hegi leadership and deployed with GitHub Actions.",
+      "tags": ["Python", "FastAPI", "Claude API", "Azure"],
+      "button": "Try the demo", "url": "https://hegimatch-smu.northcentralus.cloudapp.azure.com/"
+    },
+    {
+      "id": "pony-funds", "title": "Pony Funds", "kind": "Scholarship finder",
+      "text": "Helps SMU students find funding they qualify for. Ask a question and it writes one checked, read-only SQL query.",
+      "tags": ["MySQL", "Streamlit", "Claude API"],
+      "button": "Try it", "url": "https://ponyfunds-smu.streamlit.app/"
+    },
+    {
+      "id": "workintexas", "title": "Reimagining WorkInTexas", "kind": "UX research + prototype",
+      "text": "My own audit and redesign concept of the Texas job site. Every finding is labeled verified, assumption or hypothesis.",
+      "tags": ["UX research", "React", "TypeScript"],
+      "button": "See the prototype", "url": "https://workintexas-reimagined.vercel.app"
+    },
+    {
+      "id": "summer26", "title": "Summer '26", "kind": "Interactive animated series",
+      "text": "A comedy-drama made in The Sims 4 that happens to teach English. You pick the words and your choices move the story.",
+      "tags": ["Storytelling", "The Sims 4", "React"],
+      "button": "See the repo", "url": "https://github.com/onyxkyior/summer26"
+    },
+    {
+      "id": "aa-southwest", "title": "American vs Southwest", "kind": "Tableau dashboards, team project",
+      "text": "Hub recovery, shared-route load factors and the 2027 seats American needs. I built the Alteryx pipeline and dashboard 2.",
+      "tags": ["Tableau", "Alteryx", "BTS T-100"],
+      "button": "Open the dashboard", "url": "https://public.tableau.com/app/profile/lynne.berka/viz/Team5-DataVis/Dashboard1HubRecovery"
+    },
+    {
+      "id": "avalonbay", "title": "AvalonBay renter typing tool", "kind": "Strategy + quiz tool, team project",
+      "text": "Four questions place a renter into one of our team's segments. I designed the strategy and premium test, and built this tool.",
+      "tags": ["Segmentation", "Pricing test", "HTML/JS"],
+      "button": "See it in my portfolio", "url": "https://portfolio-onyxkyior.vercel.app"
+    }
+  ]
+}
