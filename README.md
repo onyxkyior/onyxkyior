@@ -60,7 +60,7 @@ Off the clock: The Sims, anime, digging for vinyl, thrift stores, painting, and 
 - **[portfolio](https://github.com/onyxkyior/portfolio)**: Jessica Ogwuru portfolio site `JavaScript` <sub>updated 2026-12-19</sub>
 - **[ponyfunds](https://github.com/onyxkyior/ponyfunds)** `HTML` <sub>updated 2026-12-18</sub>
 - **[workintexas-reimagined](https://github.com/onyxkyior/workintexas-reimagined)** `TypeScript` <sub>updated 2026-12-18</sub>
-- **[summer26](https://github.com/onyxkyior/summer26)** <sub>updated 2026-12-17</sub>
+- **[my-brain-app](https://github.com/onyxkyior/my-brain-app)**: My Brain second brain (my-brain-app) `JavaScript` <sub>updated 2026-12-14</sub>
 <!-- RECENT:END -->
 
 <img src="assets/gen/h-tools.svg" height="44" alt="tools" />
