@@ -57,9 +57,9 @@ Off the clock: The Sims, anime, digging for vinyl, thrift stores, painting, and 
 <img src="assets/gen/h-latest.svg" height="44" alt="latest on my github" />
 
 <!-- RECENT:START -->
-- **[portfolio](https://github.com/onyxkyior/portfolio)**: Jessica Ogwuru portfolio site `JavaScript` <sub>updated 2026-12-19</sub>
-- **[ponyfunds](https://github.com/onyxkyior/ponyfunds)** `HTML` <sub>updated 2026-12-18</sub>
-- **[workintexas-reimagined](https://github.com/onyxkyior/workintexas-reimagined)** `TypeScript` <sub>updated 2026-12-18</sub>
+- **[ponyfunds](https://github.com/onyxkyior/ponyfunds)** `HTML` <sub>updated 2026-12-23</sub>
+- **[portfolio](https://github.com/onyxkyior/portfolio)**: Jessica Ogwuru portfolio site `JavaScript` <sub>updated 2026-12-23</sub>
+- **[workintexas-reimagined](https://github.com/onyxkyior/workintexas-reimagined)** `TypeScript` <sub>updated 2026-12-23</sub>
 - **[my-brain-app](https://github.com/onyxkyior/my-brain-app)**: My Brain second brain (my-brain-app) `JavaScript` <sub>updated 2026-12-14</sub>
 <!-- RECENT:END -->
 
