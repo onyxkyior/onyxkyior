@@ -111,7 +111,7 @@ async function live() {
   const stats = { total: u.contributionsCollection.contributionCalendar.totalContributions, repos: u.repositories.totalCount, cur, best, top: top.map(([n, v]) => ({ n, pct: v.size / tot, color: v.color || C.sky })), updated: new Date().toISOString().slice(0, 10) };
   fs.writeFileSync(path.join(root, 'assets/gen/stats.json'), JSON.stringify(stats, null, 2));
   // recent public repos into README
-  const recent = u.repositories.nodes.filter(r => r.name.toLowerCase() !== P.user.toLowerCase()).slice(0, 4);
+  const recent = u.repositories.nodes.filter(r => r.name.toLowerCase() !== P.user.toLowerCase() && !(P.hideFromLatest || []).includes(r.name)).slice(0, 4);
   const md = recent.map(r => `- **[${r.name}](${r.url})**${r.description ? ': ' + r.description : ''}${r.primaryLanguage ? ` \`${r.primaryLanguage.name}\`` : ''} <sub>updated ${r.pushedAt.slice(0, 10)}</sub>`).join('\n') || '- Nothing public yet.';
   const readme = path.join(root, 'README.md'); let txt = fs.readFileSync(readme, 'utf8');
   txt = txt.replace(/<!-- RECENT:START -->[\s\S]*<!-- RECENT:END -->/, `<!-- RECENT:START -->\n${md}\n<!-- RECENT:END -->`);

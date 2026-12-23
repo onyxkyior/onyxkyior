@@ -31,7 +31,7 @@ Off the clock: The Sims, anime, digging for vinyl, thrift stores, painting, and 
 </tr>
 <tr>
 <td width="50%"><a href="https://workintexas-reimagined.vercel.app"><img src="assets/gen/card-workintexas.svg" width="100%" alt="Reimagining WorkInTexas" /></a></td>
-<td width="50%"><a href="https://github.com/onyxkyior/summer26"><img src="assets/gen/card-summer26.svg" width="100%" alt="Summer '26" /></a></td>
+<td width="50%"><a href="https://portfolio-onyxkyior.vercel.app"><img src="assets/gen/card-portfolio.svg" width="100%" alt="My portfolio site" /></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://public.tableau.com/app/profile/lynne.berka/viz/Team5-DataVis/Dashboard1HubRecovery"><img src="assets/gen/card-aa-southwest.svg" width="100%" alt="American vs Southwest dashboards" /></a></td>
